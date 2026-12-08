@@ -55,6 +55,15 @@
       "date": "2026.3.23"
     },
     {
+      "id": "cyan-confession",
+      "image": "cyan-confession.png",
+      "category": "fanart",
+      "title": "青色の告白",
+      "description": "再画@明日堇sumire​ 和@希咩咩Kaguya​ ,着重表现她们相识之前的空气感与距离感，与如今的样子形成鲜明对比，表达了作者的思乡之情。\n『这是一个平行世界里发生的故事,\n三年a班的ことり(明日堇)在楼道拒绝了同窗的告白，却看到了一直在意着的后辈きつね(希咩咩)与他人结伴同行... 』\n痛，太痛了​",
+      "author": "B站@空白小原_Ohara",
+      "date": "2026.12.6"
+    },
+    {
       "id": "mrjccc",
       "image": "mrjccc.png",
       "category": "fanart",
@@ -406,6 +415,15 @@
       "date": "2026.7.28"
     },
     {
+      "id": "yinghua-style",
+      "image": "yinghua-style.png",
+      "category": "fanart",
+      "title": "大影堇",
+      "description": "​​",
+      "author": "GPT Image 2.0 @欧根Eugen",
+      "date": "2026.12.8"
+    },
+    {
       "id": "mrjnb1703",
       "image": "mrjnb1703.png",
       "category": "emoji",
@@ -616,6 +634,16 @@
       "description": "资深符导员做的图，别杀我！",
       "author": "GPT Image 2.0 @Hechima无双大丝瓜",
       "date": "2026.4.26"
+    },
+    {
+      "id": "capsule-emoji",
+      "image": "capsule-emoji-3.png",
+      "images": ["capsule-emoji-1.png", "capsule-emoji-2.png", "capsule-emoji-3.png", "capsule-emoji-4.png"],
+      "category": "comic",
+      "title": "Grokbot风格头像",
+      "description": "将附带的图片重新诠释为极简二维机器人脸部。原图只保留发色、头发轮廓以及标志性装饰。大而圆润的奶白色脸庞，带有淡淡的椭圆形腮红。眼睛为两个尺寸相同、水平并排的黑色纯色竖胶囊形（长：粗 = 3:1）。没有虹膜、眼白、反光、睫毛、眉毛、嘴巴、鼻子。1:1 正方形画布，炭黑色纯色背景。超近特写构图：从左下方视角，头部顺时针倾斜 15° 朝镜头看。脸部和头发在左侧、下侧边缘裁切，双眼完整露出，右上方保留背景留白。大块头发，平涂马卡龙配色，极少阴影与细节。优先做出胶囊眼、无嘴机器人脸，如果原图有眼镜则保留眼镜，但不必优先复刻原图。生成一张图片。",
+      "author": "GPT Image 2.0 @Slie-wdy",
+      "date": "2026.9.27"
     }
   ]
 }
